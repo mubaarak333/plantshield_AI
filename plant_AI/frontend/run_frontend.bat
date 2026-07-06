@@ -1,0 +1,3 @@
+@echo off
+echo Starting GridMind Frontend Server...
+npm start
